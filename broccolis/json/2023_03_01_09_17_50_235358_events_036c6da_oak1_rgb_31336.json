@@ -1,0 +1,48 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 7962199003,
+      "width": 1920,
+      "height": 1080,
+      "file_name": "2023_03_01_09_17_50_235358_events_036c6da_oak1_rgb_31336.jpg",
+      "size": 958351,
+      "format": "JPEG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 8290769003,
+      "image_id": 7962199003,
+      "category_id": 7,
+      "segmentation": [],
+      "area": 2073600,
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 7,
+      "name": "broccoli",
+      "supercategory": "broccoli"
+    }
+  ]
+}
